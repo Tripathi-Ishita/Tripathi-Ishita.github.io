@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ishita Tripathi · Software engineer</title>
+<meta name="description" content="Ishita Tripathi, software engineer working on backend systems and applied GenAI with Python, FastAPI and LangGraph. Production Angular experience at Stryker.">
+<meta property="og:title" content="Ishita Tripathi · Software engineer">
+<meta property="og:description" content="Backend systems and applied GenAI. Projects, experience and resume.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tripathi-ishita.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1017">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/funnel-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="home" href="#top">Ishita Tripathi</a>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="Ishita_Tripathi_Resume.pdf" download>Resume</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="name">
+  <img class="ribbon" src="img/ribbon.svg" alt="" width="1400" height="900" fetchpriority="high">
+  <div class="wrap">
+    <h1 id="name"><span>Ishita</span><span>Tripathi</span></h1>
+    <p class="role">Software engineer<span>Backend systems and applied GenAI</span></p>
+    <p class="status">Open to backend, full-stack and applied GenAI roles, in India and abroad</p>
+    <div class="actions">
+      <a class="btn primary" href="Ishita_Tripathi_Resume.pdf" download>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13.5h12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download resume</a>
+      <a class="btn" href="https://github.com/Tripathi-Ishita">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/tripathiishita8/">LinkedIn</a>
+      <a class="btn" href="https://leetcode.com/u/Guzzleguts/">LeetCode</a>
+      <a class="btn" href="mailto:tripathiishita98@gmail.com">Email</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" aria-label="About">
+  <div class="wrap grid">
+    <div>
+      <p class="intro">I'm a software engineer focused on backend systems and applied AI. At Stryker, I implemented the new file-upload module of a production Angular and TypeScript web application. Now I'm building the backend of an AI study assistant in Python, with FastAPI and LangGraph.</p>
+    </div>
+    <ul class="facts" aria-label="Education and achievements">
+      <li><b>M.Tech, Computer Science and Engineering</b><span>MNNIT Allahabad · 2024 to 2026 · CGPA 8.70</span></li>
+      <li><b>B.Tech, Information Technology</b><span>Rajkiya Engineering College, Bijnor · 2020 to 2024 · CGPA 7.97</span></li>
+      <li><b>GATE 2024, Computer Science</b><span>All India Rank 2,495 · score 599</span></li>
+      <li><b>LeetCode</b><span>550+ problems solved in C++</span></li>
+      <li><b>Google Developer Student Clubs</b><span>Core team member · 2022 to 2023</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="head"><h2 id="exp-h">Experience</h2></div>
+    <article class="job">
+      <div class="job-top">
+        <div>
+          <h3>Stryker</h3>
+          <p class="meta">R&amp;D Intern · Gurugram · July 2025 to June 2026</p>
+          <p class="project">Application Upload Manager</p>
+        </div>
+        <div class="size" aria-label="Files up to 15 gigabytes, handled off the main thread">
+          <b>15 GB</b>
+          <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span>Maximum file size, off the main thread</span>
+        </div>
+      </div>
+      <div class="job-body">
+        <div>
+          <ul class="points">
+            <li>Implemented the redesigned file-upload module in Stryker's existing web application, used for over-the-air software updates to medical devices. It is in production.</li>
+            <li>Moved the existing hashing, chunking and upload of files up to 15 GB off the browser's main thread into Web Workers, so the app stays responsive during uploads.</li>
+            <li>Replaced the page-blocking upload dialog with a dedicated upload page and a persistent status panel, so people can keep working while files upload.</li>
+            <li>Built upload progress, fed by messages from the Web Workers, and cancellation. Fixed duplicate progress updates.</li>
+          </ul>
+          <ul class="chips" aria-label="Technologies"><li>Angular</li><li>TypeScript</li><li>RxJS</li><li>Angular CDK</li><li>Web Workers</li></ul>
+        </div>
+        <div>
+          <div class="compare">
+            <figure>
+              <div class="screen" aria-hidden="true">
+                <div class="ln m"></div><div class="ln"></div><div class="ln s"></div><div class="ln m"></div>
+                <div class="veil"><div class="dialog"><div class="ln s"></div><div class="track"><i></i></div></div></div>
+              </div>
+              <figcaption><b>Before</b>A dialog blocked the whole page until the upload finished.</figcaption>
+            </figure>
+            <figure>
+              <div class="screen" aria-hidden="true">
+                <div class="ln m"></div><div class="ln"></div><div class="ln s"></div><div class="ln m"></div>
+                <div class="panel"><div class="ln"></div><div class="track"><i></i></div></div>
+              </div>
+              <figcaption><b>After</b>Uploads run in the background with a status panel.</figcaption>
+            </figure>
+          </div>
+          <p class="note"><b>Why the workers came first.</b> The old dialog hid the cost of hashing large files, because nobody could click anything anyway. Once people could move around during an upload, hashing on the main thread would have frozen the page. So the hashing, chunking and upload moved into Web Workers before the dialog was removed.</p>
+          <p class="fine">Simplified drawings. Stryker's internal application isn't shown.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <div class="head"><h2 id="proj-h">Projects</h2><p>Three apps, from a mobile prototype to an AI backend I'm still building.</p></div>
+
+    <article class="case" id="ai-learning-companion" aria-labelledby="ai-h">
+      <div class="case-head">
+        <div>
+          <h3 id="ai-h">AI Learning Companion</h3>
+          <p class="lede">Ask questions about your own PDFs, web pages, YouTube transcripts and notes. Answers come from your material, with the passages they were built from.</p>
+          <p class="status">In active development</p>
+        </div>
+        <div>
+          <div class="links">
+            <a class="btn primary" href="https://studybook-ai.streamlit.app">Live demo</a>
+            <a class="btn" href="https://github.com/Tripathi-Ishita/ai-learning-companion">Code</a>
+          </div>
+          <p class="wake">The demo runs on a free host that sleeps when idle.<br>If it's asleep, wake it and give it a minute.</p>
+        </div>
+      </div>
+      <ul class="chips" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>LangChain</li><li>ChromaDB</li><li>Groq</li><li>pytest</li><li>Streamlit</li></ul>
+
+      <div class="steps2">
+        <figure>
+          <p class="stepnum"><span>1</span>Upload a document</p>
+          <div class="shot"><img src="img/ai-upload.webp" width="602" height="1360" loading="lazy" alt="The app's sidebar: a Docker notes file uploaded, with a box to add a web page or YouTube link, and the file listed under Sources."></div>
+        </figure>
+        <figure>
+          <p class="stepnum"><span>2</span>Ask a question about it</p>
+          <div class="shot wide" tabindex="0" role="region" aria-label="Answer screenshot, scrolls sideways on small screens"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/ai-answer.webp" width="1446" height="389" loading="lazy" alt="The question What is Docker?, answered by the tutor agent with an analogy and a technical explanation, and a Retrieved chunks panel below."></div>
+          <p class="shots-cap">The router sent this question to the tutor agent, which explains with an analogy first. "Retrieved chunks" opens the passages from the uploaded notes that the answer used.</p>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <h4>How it works</h4>
+        <div class="flow">
+          <div class="lane">
+            <span>Adding material</span>
+            <div class="steps">
+              <div class="step"><b>Your sources</b>PDF, web page, YouTube, notes</div><div class="arrow" aria-hidden="true"></div>
+              <div class="step accent"><b>FastAPI /upload</b><small>Type, size and file-name checks</small></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step"><b>Split into chunks</b><small>500 characters, 50 overlap</small></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step"><b>Embed</b><small>Multilingual MiniLM</small></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step store"><b>ChromaDB</b><small>Vector store</small></div>
+            </div>
+          </div>
+          <div class="lane">
+            <span>Asking a question</span>
+            <div class="steps">
+              <div class="step"><b>Question</b>From the chat</div><div class="arrow" aria-hidden="true"></div>
+              <div class="step accent"><b>FastAPI /ask</b><small>Runs the LangGraph graph</small></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step"><b>Router</b><small>An LLM call picks one agent</small></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step accent"><b>Specialist agent</b><span class="agents"><i>Tutor</i><i>Quiz</i><i>Research</i></span></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step store"><b>Search tool</b><small>Top 4 chunks from ChromaDB</small></div><div class="arrow" aria-hidden="true"></div>
+              <div class="step"><b>Answer</b><small>With cited passages</small></div>
+            </div>
+          </div>
+          <p class="flow-note">The agent decides whether to search, and can search again. The loop stops after 6 steps per question. Conversation memory is saved in SQLite. The LLM is gpt-oss-20b, served by Groq.</p>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h4>Engineering decisions</h4>
+        <div class="decisions">
+          <div class="decision"><h5>A router in front of three agents</h5><p>One short LLM call reads the question and picks the tutor, quiz or research agent, each with its own prompt. If the router answers anything unexpected, it falls back to the tutor.</p><p>Trade-off: one extra model call per question, in exchange for focused prompts.</p></div>
+          <div class="decision"><h5>The agent searches, with a hard stop</h5><p>The model decides when to search your documents and whether to search again. A step counter ends the loop after 6 steps.</p><p>Trade-off: flexible, but the stop can cut an answer short. Making sure an answer is always returned is the next fix.</p></div>
+          <div class="decision"><h5>Uploads are checked on the server</h5><p>Only PDF and text files get in. A PDF must start with the real PDF signature, text must be valid UTF-8, and there is a 10 MB limit, with 400 and 413 errors. File names are cut down to the bare name, so a path like ../../x can't escape the upload folder.</p><p>Covered by pytest tests, including through the API.</p></div>
+          <div class="decision"><h5>Re-uploading replaces old text</h5><p>Uploading a file again removes its old chunks before adding the new ones, so search never returns stale text.</p><p>Covered by a test: a 10-chunk file re-uploaded as 6 chunks leaves 6.</p></div>
+          <div class="decision"><h5>Models load on first use</h5><p>The Groq client and embedding model are created the first time they're needed, not when the code is imported. Importing the API went from 97 s to 20 s.</p><p>It also lets tests and CI run without an API key or a model download.</p></div>
+          <div class="decision"><h5>Answers you can check</h5><p>Every chunk keeps its source. Citations show the file name and PDF page, and the chat shows the passages behind each answer.</p><p>Page numbers start at 1, as people expect, not at 0.</p></div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h4>Where it stands</h4>
+        <div class="road">
+          <div class="done"><h5>Done</h5><ul><li>RAG over 4 source types</li><li>Router and 3 LangGraph agents</li><li>Citations and source passages</li><li>Upload checks, path-traversal fix</li><li>pytest tests</li></ul></div>
+          <div class="now"><h5>In progress</h5><ul><li>Tests with a fake LLM</li><li>GitHub Actions CI</li></ul></div>
+          <div class="next"><h5>Next</h5><ul><li>PostgreSQL (SQLAlchemy, Alembic)</li><li>JWT login, per-user data</li><li>Docker Compose deployment</li><li>Angular frontend</li></ul></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="task-manager" aria-labelledby="tm-h">
+      <div class="case-head">
+        <div>
+          <h3 id="tm-h">Task Manager</h3>
+          <p class="lede">An Android task planner. Move through the week, add tasks with a time and one of ten categories, tick them off as you go, and they stay on the device.</p>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="https://task-manager-psi-beryl-84.vercel.app">Live demo</a>
+          <a class="btn" href="https://github.com/Tripathi-Ishita/Task-Manager">Code</a>
+        </div>
+      </div>
+      <ul class="chips" aria-label="Technologies"><li>React Native</li><li>TypeScript</li><li>Zustand</li><li>AsyncStorage</li><li>React Navigation</li><li>OpenWeather API</li></ul>
+      <div class="phones" style="--n:4" tabindex="0" aria-label="Task Manager screenshots">
+        <figure><img src="img/tm-splash.webp" width="480" height="960" loading="lazy" alt="Start screen: Task Manager, plan your day, one task at a time, with a Get Started button."><figcaption>Start</figcaption></figure>
+        <figure><img src="img/tm-home.webp" width="480" height="960" loading="lazy" alt="Day view with the week strip, 2 of 4 tasks done, the weather, and today's tasks."><figcaption>Your day</figcaption></figure>
+        <figure><img src="img/tm-new-task.webp" width="480" height="960" loading="lazy" alt="New task form with title, date, start and end time, and ten category choices."><figcaption>New task</figcaption></figure>
+        <figure><img src="img/tm-delete.webp" width="480" height="960" loading="lazy" alt="Edit task screen with a dialog asking whether to delete the task."><figcaption>Delete a task</figcaption></figure>
+      </div>
+      <p class="shots-cap">Screens from the browser version of the app, with sample tasks and weather.</p>
+      <div class="sub">
+        <h4>Engineering decisions</h4>
+        <div class="decisions">
+          <div class="decision"><h5>Zustand over Context API</h5><p>I built the shared state both ways, first with Context API and then with Zustand, and kept Zustand because it cut the provider boilerplate shared across screens.</p></div>
+          <div class="decision"><h5>Saved on the device</h5><p>Tasks are saved with AsyncStorage through Zustand's persist middleware, so they survive closing and restarting the app, with no account needed.</p></div>
+          <div class="decision"><h5>One form for create and edit</h5><p>The same form creates and edits a task, with inline checks: no empty titles, no start times in the past, and the end must come after the start.</p></div>
+          <div class="decision"><h5>A day you can track</h5><p>Ticking a task updates the day's progress and moves finished tasks to the bottom. Each of the ten categories has its own icon and colour, and live weather comes from the OpenWeather REST API.</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="v-care" aria-labelledby="vc-h">
+      <div class="case-head">
+        <div>
+          <h3 id="vc-h">V-Care</h3>
+          <p class="lede">A healthcare app prototype with separate patient and doctor sides. Patients book appointments, track medicines and read first-aid guidance. Doctors see their bookings and patient details.</p>
+        </div>
+        <div class="links"><a class="btn" href="https://github.com/Tripathi-Ishita/V-Care">Code</a></div>
+      </div>
+      <ul class="chips" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>Firebase Auth</li><li>Cloud Firestore</li><li>Firebase Storage</li></ul>
+      <div class="phones" style="--n:4" tabindex="0" aria-label="V-Care screenshots">
+        <figure><img src="img/vc-role.webp" width="480" height="930" loading="lazy" alt="Choose Patient or Doctor."><figcaption>Choose a role</figcaption></figure>
+        <figure><img src="img/vc-patient.webp" width="480" height="936" loading="lazy" alt="Patient home with medication reminders, records, consultation and health tips."><figcaption>Patient home</figcaption></figure>
+        <figure><img src="img/vc-booking.webp" width="480" height="930" loading="lazy" alt="Booking an appointment with a doctor by date and time slot."><figcaption>Booking</figcaption></figure>
+        <figure><img src="img/vc-doctor.webp" width="480" height="936" loading="lazy" alt="Doctor home with today's appointments."><figcaption>Doctor home</figcaption></figure>
+      </div>
+      <div class="sub two">
+        <div>
+          <h4>How it fits together</h4>
+          <div class="flow"><div class="lane" style="grid-template-columns:minmax(0,1fr)"><div class="steps" style="flex-direction:column">
+            <div class="step"><b>Choose patient or doctor</b></div><div class="arrow vert" aria-hidden="true"></div>
+            <div class="step accent"><b>Firebase Authentication</b><small>Sign-up, login, password reset</small></div><div class="arrow vert" aria-hidden="true"></div>
+            <div class="step"><b>Patient app or doctor app</b><small>Routed by role</small></div><div class="arrow vert" aria-hidden="true"></div>
+            <div class="step store"><b>Cloud Firestore and Firebase Storage</b><small>User profiles; profile photos</small></div>
+          </div></div></div>
+        </div>
+        <ul class="points" style="align-self:center">
+          <li>Patients book an appointment by day and time slot, set medicine reminders and read first-aid tips.</li>
+          <li>Doctors see booked appointments and the patient's details.</li>
+          <li>Firebase Authentication handles sign-up, login and password reset, and each role lands in its own app.</li>
+          <li>User profiles live in Cloud Firestore, profile photos in Firebase Storage.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="skills" id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <div class="head"><h2 id="skills-h">Skills</h2></div>
+    <div class="skill-grid">
+      <div style="--c:var(--blue)"><h3>Backend and data</h3><ul><li>Python, FastAPI</li><li>REST APIs</li><li>ChromaDB (vector store), Streamlit</li><li>Firebase: Auth, Firestore, Storage</li></ul></div>
+      <div style="--c:var(--violet)"><h3>Applied GenAI</h3><ul><li>RAG: chunking, embeddings, retrieval</li><li>LangChain, LangGraph</li><li>AI agents, tool calling</li><li>Groq API</li></ul></div>
+      <div style="--c:var(--cyan)"><h3>Frontend and mobile</h3><ul><li>Angular, RxJS, Angular CDK</li><li>Web Workers</li><li>React, React Native, Zustand</li><li>Flutter</li></ul></div>
+      <div><h3>Languages</h3><ul><li>Python, TypeScript, JavaScript</li><li>C++, C</li><li>Dart</li></ul></div>
+      <div><h3>Testing and tools</h3><ul><li>pytest</li><li>Git, GitHub</li></ul></div>
+      <div><h3>Computer science</h3><ul><li>Data structures and algorithms</li><li>OOP, operating systems</li><li>DBMS, computer networks</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Hiring for backend, full-stack or applied GenAI?</h2>
+    <a class="mail" href="mailto:tripathiishita98@gmail.com">tripathiishita98@gmail.com</a>
+    <div class="actions">
+      <a class="btn primary" href="Ishita_Tripathi_Resume.pdf" download>Download resume</a>
+      <a class="btn" href="https://www.linkedin.com/in/tripathiishita8/">LinkedIn</a>
+      <a class="btn" href="https://github.com/Tripathi-Ishita">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Ishita Tripathi</div></footer>
+
+<script>
+{const n=document.getElementById('nav');const f=()=>n.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',f,{passive:true});f()}
+</script>
+</body>
+</html>
